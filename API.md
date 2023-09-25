@@ -1,0 +1,1 @@
+This is the API documentation for service provided by Forus Core.
