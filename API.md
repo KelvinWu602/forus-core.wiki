@@ -13,7 +13,7 @@ The
 
 
 ## **POST**
-* /message
+* /postMessage
 
 Call this endpoint when sending out a message
 
