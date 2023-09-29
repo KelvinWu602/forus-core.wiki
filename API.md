@@ -29,4 +29,12 @@ Call this endpoint when sending out a message
 |409| Error as the ID is used. Resend with another ID|
 |500| Internal server errors and the message is failed to deliver. Needs retry|
 
+* /join-cluster
+
+Call this endpoint when sending out a message
+
+* /leave-cluster
+
+Call this endpoint when sending out a message
+
 
